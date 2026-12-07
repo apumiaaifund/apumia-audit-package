@@ -1,3 +1,5 @@
+[![M8ven Score](https://m8ven.ai/badge/mcp/apumiaaifund/apumia-audit-package)](https://m8ven.ai/mcp/apumiaaifund/apumia-audit-package?s=readme)
+
 # apumia-audit-package-demo
 
 Distribution demo: apumia-audit-package.
